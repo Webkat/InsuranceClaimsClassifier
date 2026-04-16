@@ -1,0 +1,18 @@
+## .NET gitignore
+bin/
+obj/
+*.user
+*.suo
+.vs/
+publish/
+
+## User secrets (NEVER commit API keys)
+secrets.json
+appsettings.Development.json
+
+## Rider / Rider
+.idea/
+
+## OS
+.DS_Store
+Thumbs.db
